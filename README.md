@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>A gamified Japanese learning platform for Spanish-speaking learners.</strong><br/>
-  From your first hiragana to passing the JLPT N5, with lessons, mini-games, mock exams and native-voice audio.
+  From your first hiragana to passing the JLPT N5, with lessons, mini-games, mock exams and natural-sounding Japanese voice audio.
 </p>
 
 <p align="center">
